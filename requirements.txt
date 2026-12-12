@@ -1,0 +1,1 @@
+# No third-party runtime or test dependencies (AST scan, 2026-12-13).
